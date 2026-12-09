@@ -1,5 +1,5 @@
 # The libraries from alloworld-kits (github.com/MrJimmmySmitts/alloworld-kits), pinned by
 # tag (the same as pyproject.toml's dependencies). To change a library and the greenhouse
 # together, `task setup:kits` installs them editable from a copy beside this repository.
-sketchkit[qt,flet] @ git+https://github.com/MrJimmmySmitts/alloworld-kits@v0.5.0#subdirectory=sketchkit
-savekit @ git+https://github.com/MrJimmmySmitts/alloworld-kits@v0.5.0#subdirectory=savekit
+sketchkit[qt,flet] @ git+https://github.com/MrJimmmySmitts/alloworld-kits@v0.5.1#subdirectory=sketchkit
+savekit @ git+https://github.com/MrJimmmySmitts/alloworld-kits@v0.5.1#subdirectory=savekit
