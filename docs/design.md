@@ -4,6 +4,8 @@ A calm game of looking after plants over real time, played in short visits throu
 day. It began as Number Go Up's Garden Shed and became a game of its own, which the app
 imports.
 
+How it began, inside Number Go Up, is in [origins.md](origins.md).
+
 ## The greenhouse
 
 Seven stands in an arc, each with a pot, and a Supplies bench: seeds of each crop,
