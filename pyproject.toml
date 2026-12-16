@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "greenhouse"
-version = "0.2.7"
+version = "0.2.8"
 description = "Greenhouse: grow crops in pots over real time, on the desktop and Android."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -12,8 +12,8 @@ license = "LicenseRef-Proprietary"
 license-files = ["LICENSE"]
 dependencies = [
     # The libraries from alloworld-kits, by tag (as requirements/libs.txt).
-    "sketchkit @ git+https://github.com/MrJimmmySmitts/alloworld-kits@v0.10.1#subdirectory=sketchkit",
-    "savekit @ git+https://github.com/MrJimmmySmitts/alloworld-kits@v0.10.1#subdirectory=savekit",
+    "sketchkit @ git+https://github.com/MrJimmmySmitts/alloworld-kits@v0.10.2#subdirectory=sketchkit",
+    "savekit @ git+https://github.com/MrJimmmySmitts/alloworld-kits@v0.10.2#subdirectory=savekit",
 ]
 
 [project.optional-dependencies]
