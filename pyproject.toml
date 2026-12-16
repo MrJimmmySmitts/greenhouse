@@ -4,16 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "greenhouse"
-version = "0.2.8"
+version = "0.2.9"
 description = "Greenhouse: grow crops in pots over real time, on the desktop and Android."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "LicenseRef-Proprietary"
 license-files = ["LICENSE"]
 dependencies = [
-    # The libraries from alloworld-kits, by tag (as requirements/libs.txt).
-    "sketchkit @ git+https://github.com/MrJimmmySmitts/alloworld-kits@v0.10.2#subdirectory=sketchkit",
-    "savekit @ git+https://github.com/MrJimmmySmitts/alloworld-kits@v0.10.2#subdirectory=savekit",
+    # The libraries from alloworld-kits: any release in these ranges, so an app needn't wait
+    # for this game to take a fix (requirements/libs.txt pins the tag it's tested on).
+    "sketchkit>=0.4.0,<0.5",
+    "savekit>=0.1.1,<0.2",
 ]
 
 [project.optional-dependencies]

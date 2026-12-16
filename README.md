@@ -55,7 +55,9 @@ The tasks are in `Taskfile.yml` ([taskfile.dev](https://taskfile.dev)): `task --
 | `phone/` | The Flet app: `screen` (what Number Go Up shows too), `app` |
 
 The libraries are from [alloworld-kits](https://github.com/MrJimmmySmitts/alloworld-kits),
-pinned by tag in `requirements/libs.txt` and `pyproject.toml`: `sketchkit` (drawing)
+asked for by version range in `pyproject.toml` (any release in it will do, so an app
+takes a kits fix without waiting for this game) and pinned by tag in
+`requirements/libs.txt`, the one tested here: `sketchkit` (drawing)
 and `savekit` (the save: where it's kept, written whole, checked when read).
 
 ### Releases

@@ -13,7 +13,8 @@ no accounts, servers or tracking.
 
 - `src/greenhouse/`: the game. Everything but `desktop/` (Qt) and `phone/` (Flet) is
   toolkit-free; `tests/test_layout.py` checks it.
-- The libraries are alloworld-kits' (`sketchkit`, `savekit`), pinned by tag. Code
+- The libraries are alloworld-kits' (`sketchkit`, `savekit`), pinned by tag in `requirements/libs.txt` and asked for by version range in
+  `pyproject.toml` (the next minor version is out: a breaking change). Code
   general enough for another game goes there, not here.
 - `mobile/`: the Android project. `mobile/src/greenhouse` and the libraries there are
   copies made by the build: never edit them.
