@@ -43,7 +43,11 @@ Levels are checked only for something new (`why_locked`), never in replay.
 - **Tests** for every change, at the level where it can break: the rules (and the
   contract fixture), the levels, the save, the keeper and tracker, the drawing, the
   desktop (Qt offscreen) and the phone screen (a stand-in page).
-- **Versions** stay below 1.0. A release bumps `pyproject.toml` and
+- **Versions** have three parts, [Full Release].[Major Update].[Minor Update] (`0.12.3`),
+  and never a fourth. Full Release stays 0 until the game is finished: 1.0.0 is the
+  final version. A feature release (something new to play) bumps the Major Update and
+  resets the Minor (`0.12.3` to `0.13.0`); fixes, tuning and small changes bump the Minor
+  Update (`0.12.3` to `0.12.4`). Each part goes up to 99. A release bumps `pyproject.toml` and
   `mobile/pyproject.toml` together; push the tag only when asked.
 
 ## Commits
