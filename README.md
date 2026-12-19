@@ -50,6 +50,7 @@ The tasks are in `Taskfile.yml` ([taskfile.dev](https://taskfile.dev)): `task --
 | `save`, `keeper` | The save file (checked as it's read); the host over it that records what's done |
 | `host` | What a screen needs from whoever shows it (the keeper here, Number Go Up there) |
 | `words`, `palette` | What's said; the light and dark themes |
+| `embed` | All another app (Number Go Up) takes, in one place: the rules and words without the standalone save, keeper or apps (`tests/test_embed.py` checks it loads no toolkit) |
 | `drawing/` | Drawn through sketchkit's `Sketch`: `layout` (the computer's and the phone's), `draw` |
 | `desktop/` | The Qt app: `view`, `panel` (what Number Go Up shows too), `style`, `window`, `main` |
 | `phone/` | The Flet app: `screen` (what Number Go Up shows too), `app` |
@@ -57,7 +58,7 @@ The tasks are in `Taskfile.yml` ([taskfile.dev](https://taskfile.dev)): `task --
 The libraries are from [alloworld-kits](https://github.com/MrJimmmySmitts/alloworld-kits),
 asked for by version range in `pyproject.toml` (any release in it will do, so an app
 takes a kits fix without waiting for this game) and pinned by tag in
-`requirements/libs.txt`, the one tested here: `sketchkit` (drawing)
+`requirements/libs.txt`, the one tested here (v0.29.0): `sketchkit` (drawing)
 and `savekit` (the save: where it's kept, written whole, checked when read).
 
 ### Releases
